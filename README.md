@@ -31,8 +31,8 @@ Copy `.env.example` to `.env.local` and fill in:
 |---|---|
 | `RESEND_API_KEY` | API key from [resend.com](https://resend.com) used to email form submissions |
 | `CONTACT_TO_EMAIL` | Inbox that receives enquiries and newsletter sign-ups |
-| `CONTACT_FROM_EMAIL` | Verified sender, e.g. `Akshara Academy <hello@aksharaacademy.net.in>`. Verify the domain in Resend first. |
-| `NEXT_PUBLIC_SITE_URL` | Public URL (used in the sitemap, canonical links and Open Graph), e.g. `https://www.aksharaacademy.net.in` |
+| `CONTACT_FROM_EMAIL` | Verified sender, e.g. `Akshara Academy <hello@aksharaacademyalapakkam.in>`. Verify the domain in Resend first. |
+| `NEXT_PUBLIC_SITE_URL` | Public URL (used in the sitemap, canonical links and Open Graph), e.g. `https://www.aksharaacademyalapakkam.in` |
 
 In development without `RESEND_API_KEY`, form submissions are printed to the terminal instead of emailed. In production without it, the form shows a friendly "please WhatsApp us" message.
 
@@ -82,7 +82,7 @@ Save the file and the page updates. Icons are referred to by name (see `componen
 1. Push this folder to a GitHub repository.
 2. In Vercel, choose **Add New → Project** and import the repository. The framework is detected automatically.
 3. Add the environment variables above under **Settings → Environment Variables**.
-4. Deploy, then add your domain (`aksharaacademy.net.in`) under **Settings → Domains**.
+4. Deploy, then add your domain (`aksharaacademyalapakkam.in`) under **Settings → Domains**.
 
 ## Project structure
 

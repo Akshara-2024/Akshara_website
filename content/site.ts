@@ -11,7 +11,7 @@ export const site = {
   motto: "Fun is just another word for learning",
   description:
     "Akshara Academy is a Montessori play school and daycare in Alapakkam, Chennai, offering Playgroup to Mont II, daycare until 7 PM and after-school activities under one roof.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.aksharaacademy.net.in",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.aksharaacademyalapakkam.in",
 
   contact: {
     phones: [
