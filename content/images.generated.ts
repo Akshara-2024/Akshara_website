@@ -122,8 +122,8 @@ export const generatedImages: Record<string, GeneratedImage> = {
     "height": 1067,
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJbACdAEOmFigBpeAAP74aFMBtNeK0RJMwETvGElB4rXt51OSYsIRcjKZj2U2UEWr1ntPNpqvOULNmaypO2RLtjU9Mcw+2FdUkAAA"
   },
-  "teachers-stage-dance": {
-    "src": "/images/teachers-stage-dance.webp",
+  "parents-stage-dance": {
+    "src": "/images/parents-stage-dance.webp",
     "width": 1600,
     "height": 1067,
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJbACsAYuvwnhKkhUQAD+76MBuyBT2eGzmw1bXtoGlBqSIuoWmBWxmxdV8mx+XDnkt3fcMXiqpjGIEPrB/t22ZWdb77G1QVQqzMHAAAA="

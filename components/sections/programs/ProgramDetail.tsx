@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 export function ProgramDetail({ p, index }: { p: Program; index: number }) {
   const a = accent[p.accent];
   const flip = index % 2 === 1;
-  const routine = p.slug === "daycare" ? daycareRoutine : p.slug === "after-school" ? null : preschoolRoutine;
+  const routine = p.slug === "daycare" ? daycareRoutine : p.slug === "after-school" ? null : preschoolRoutine(p);
 
   return (
     <section id={p.slug} aria-labelledby={`${p.slug}-title`} className={cn("scroll-mt-24 py-14 md:py-20", index % 2 === 1 && "bg-white")}>

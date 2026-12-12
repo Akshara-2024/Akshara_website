@@ -68,13 +68,13 @@ export const dayTimeline = {
   eyebrow: "A day at Akshara",
   title: "Busy little days, happy little faces",
   steps: [
-    { time: "9:00 AM", title: "Hello & welcome", text: "Warm greetings at the gate and a calm start to the day.", icon: "sun", image: "" },
+    { time: "9:30 AM", title: "Hello & welcome", text: "Warm greetings at the gate and a calm start to the day.", icon: "sun", image: "" },
     { time: "", title: "Circle time", text: "Rhymes, greetings and sharing stories together.", icon: "smile", image: "onam-pookalam" },
     { time: "", title: "Montessori work", text: "Hands-on activities that build focus and independence.", icon: "shapes", image: "classroom-chalkboard-group" },
     { time: "", title: "Yoga & movement", text: "Stretching, balancing and breathing, little bodies on the move.", icon: "activity", image: "outdoor-yoga" },
     { time: "", title: "Outdoor play", text: "Slides, tunnels and see-saws on our soft-turf play area.", icon: "tree", image: "outdoor-play-area" },
     { time: "", title: "Music & stories", text: "Songs, slokas and storytime to wind down.", icon: "music", image: "bhajan-performance" },
-    { time: "2:00 PM", title: "Home time", text: "Off home with a smile, or on to daycare until 7 PM.", icon: "home", image: "" },
+    { time: "12:30 / 2 PM", title: "Home time", text: "Playgroup and Nursery go home at 12:30, Mont I and II at 2. Or stay on at daycare until 7 PM.", icon: "home", image: "" },
   ],
 };
 
@@ -85,10 +85,10 @@ export const whyUs = {
     { icon: "cctv", title: "CCTV monitoring", text: "Classrooms and play areas monitored." },
     { icon: "users", title: "10:1 teacher ratio", text: "Small groups, more attention." },
     { icon: "zap", title: "24/7 power backup", text: "Comfortable classrooms, always." },
-    { icon: "bus", title: "Transport facility", text: "Safe pick-up and drop." },
+    { icon: "music", title: "20 after-school activities", text: "Abacus to Silambam, under one roof." },
     { icon: "book", title: "CBSE & IGCSE compatible", text: "A syllabus ready for big school." },
     { icon: "badge", title: "ISO 9001:2015 certified", text: "Quality processes you can trust." },
-    { icon: "clock", title: "Daycare until 7 PM", text: "Made for working parents." },
+    { icon: "clock", title: "Daycare 9 AM – 7 PM", text: "From age 2, made for working parents." },
     { icon: "wallet", title: "Affordable fees", text: "Quality learning within reach." },
   ],
 };

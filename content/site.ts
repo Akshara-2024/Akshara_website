@@ -41,8 +41,8 @@ export const site = {
   },
 
   hours: {
-    school: { label: "Play school", opens: "09:00", closes: "14:00", display: "9:00 AM – 2:00 PM" },
-    daycare: { label: "Daycare", opens: "09:00", closes: "19:00", display: "Until 7:00 PM" },
+    school: { label: "Play school", opens: "09:30", closes: "14:00", display: "9:30 AM – 2:00 PM" },
+    daycare: { label: "Daycare", opens: "09:00", closes: "19:00", display: "9:00 AM – 7:00 PM" },
     days: "{{TODO: working days, e.g. Monday – Saturday}}",
     /** schema.org day names; leave empty until the working days are confirmed */
     schemaDays: [] as string[],

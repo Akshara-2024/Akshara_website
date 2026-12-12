@@ -14,26 +14,37 @@ export interface Program {
 }
 
 /**
- * Programs as shown on the school banner: Montessori Preschool (Playgroup to Mont II),
- * Daycare and After-School Activities.
+ * Programs: Montessori Preschool (Playgroup, Nursery, Mont I, Mont II),
+ * Daycare and After-School Activities. Ages and timings confirmed by the school (Dec 2026).
  */
 export const programs: Program[] = [
   {
     slug: "playgroup",
     name: "Playgroup",
-    age: "{{TODO: age range, e.g. 1.5 – 2.5 yrs}}",
-    timings: "9:00 AM – 2:00 PM",
+    age: "2 – 2 yrs 11 months",
+    timings: "9:30 AM – 12:30 PM",
     summary: "A gentle first step away from home, full of play, rhymes and new friends.",
     focus: ["Settling in with care", "Sensory and motor play", "Rhymes, songs and stories"],
     accent: "star",
-    image: "nursery-classroom-tables",
+    image: "purple-colour-day",
     icon: "blocks",
+  },
+  {
+    slug: "nursery",
+    name: "Nursery",
+    age: "3 – 3 yrs 11 months",
+    timings: "9:30 AM – 12:30 PM",
+    summary: "Growing independence through hands-on play, early sounds and lots of conversation.",
+    focus: ["Early sounds and letters", "Fine-motor and pre-writing work", "Play, music and movement"],
+    accent: "orange",
+    image: "nursery-classroom-tables",
+    icon: "sprout",
   },
   {
     slug: "mont-1",
     name: "Mont I",
-    age: "{{TODO: age range}}",
-    timings: "9:00 AM – 2:00 PM",
+    age: "4 – 4 yrs 11 months",
+    timings: "9:30 AM – 2:00 PM",
     summary: "Hands-on Montessori work that builds focus, independence and early language.",
     focus: ["Practical life skills", "Phonics and early sounds", "Number sense with Montessori material"],
     accent: "royal",
@@ -43,8 +54,8 @@ export const programs: Program[] = [
   {
     slug: "mont-2",
     name: "Mont II",
-    age: "{{TODO: age range}}",
-    timings: "9:00 AM – 2:00 PM",
+    age: "5 – 5 yrs 11 months",
+    timings: "9:30 AM – 2:00 PM",
     summary: "Confident readers and thinkers, ready for big school. Syllabus compatible with CBSE & IGCSE.",
     focus: ["Reading and writing readiness", "Maths foundations", "Confidence on stage"],
     accent: "leaf",
@@ -54,9 +65,9 @@ export const programs: Program[] = [
   {
     slug: "daycare",
     name: "Daycare",
-    age: "{{TODO: age range}}",
-    timings: "Until 7:00 PM",
-    summary: "A safe, caring afternoon for working parents, under CCTV monitoring.",
+    age: "From 2 years",
+    timings: "9:00 AM – 7:00 PM",
+    summary: "A safe, caring full day for working parents, under CCTV monitoring.",
     focus: ["Safe, CCTV-monitored care", "Supervised indoor and outdoor play", "{{TODO: meals / nap routine}}"],
     accent: "berry",
     icon: "home",
@@ -68,7 +79,7 @@ export const programs: Program[] = [
     timings: "{{TODO: batch timings}}",
     summary: "20 activities from Abacus and Chess to Silambam and Bhajan, all in one place.",
     focus: ["Abacus, Vedic Maths, Chess", "Dance, Vocal, Instruments", "Yoga, Karate, Silambam"],
-    accent: "orange",
+    accent: "leaf",
     image: "bhajan-performance",
     icon: "music",
   },
@@ -85,25 +96,29 @@ export const programsPage = {
   hero: {
     eyebrow: "Programs",
     title: "A program for every little step",
-    text: "Montessori Preschool from Playgroup to Mont II, Daycare until 7 PM, and After-School Activities, all at one address in Alapakkam.",
+    text: "Montessori Preschool from Playgroup to Mont II, Daycare from 9 AM to 7 PM, and After-School Activities, all at one address in Alapakkam.",
   },
   routineTitle: "A typical day",
   activitiesTitle: "Activities on offer",
 };
 
-/** Routine shown on preschool program cards. {{TODO: confirm order and add times}} */
-export const preschoolRoutine = [
-  { time: "9:00 AM", title: "Hello & welcome" },
+/**
+ * Routine shown on preschool program cards; home time comes from the class's own timings.
+ * {{TODO: confirm the order of activities}}
+ */
+export const preschoolRoutine = (p: Program) => [
+  { time: "9:30 AM", title: "Hello & welcome" },
   { time: "", title: "Circle time" },
   { time: "", title: "Montessori work" },
   { time: "", title: "Yoga & movement" },
   { time: "", title: "Outdoor play" },
   { time: "", title: "Music & stories" },
-  { time: "2:00 PM", title: "Home time" },
+  { time: p.timings.split("–")[1]?.trim() ?? "", title: "Home time, or stay on at daycare" },
 ];
 
 export const daycareRoutine = [
-  { time: "2:00 PM", title: "Daycare begins after class" },
+  { time: "9:00 AM", title: "Daycare opens" },
+  { time: "", title: "Preschoolers can join daycare after class" },
   { time: "", title: "{{TODO: daycare routine, e.g. lunch, rest, play}}" },
-  { time: "Until 7:00 PM", title: "Pick-up" },
+  { time: "7:00 PM", title: "Last pick-up" },
 ];

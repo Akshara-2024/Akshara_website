@@ -9,6 +9,7 @@ export function Team() {
     <section aria-labelledby="team-title" className="bg-white py-section">
       <div className="container">
         <SectionHeading id="team-title" eyebrow={team.eyebrow} title={team.title} text={team.text} />
+        {hasImage(team.groupPhoto) && (
         <Reveal>
           <figure className="mx-auto max-w-4xl">
             <div className="relative aspect-[16/10] overflow-hidden rounded-[32px] shadow-lift md:rounded-[44px]">
@@ -17,6 +18,7 @@ export function Team() {
             <figcaption className="mt-4 text-center text-ink-muted">{team.groupCaption}</figcaption>
           </figure>
         </Reveal>
+        )}
         {team.members.length > 0 && (
           <Stagger as="ul" className="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4">
             {team.members.map((m) => (

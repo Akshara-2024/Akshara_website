@@ -50,8 +50,9 @@ export const team = {
   eyebrow: "Our team",
   title: "Caring teachers who know every child",
   text: "A 10:1 teacher ratio means every child gets noticed, encouraged and cared for.",
-  groupPhoto: "teachers-stage-dance",
-  groupCaption: "Our teachers on stage at Annual Day",
+  /** slug of a staff group photo, once one is available {{TODO}} */
+  groupPhoto: "",
+  groupCaption: "",
   /** {{TODO: add teachers (name, role, photo slug) — the grid appears once this list has entries}} */
   members: [] as TeamMember[],
 };
@@ -63,7 +64,7 @@ export const safety = {
     { icon: "cctv", title: "CCTV monitoring", text: "Classrooms and play areas are monitored by CCTV." },
     { icon: "users", title: "10:1 teacher ratio", text: "Small groups so no child goes unnoticed." },
     { icon: "zap", title: "24/7 power backup", text: "Fans, lights and comfort, even during power cuts." },
-    { icon: "bus", title: "Transport facility", text: "Safe pick-up and drop for families who need it." },
+    { icon: "tree", title: "Soft-turf play area", text: "Slides, tunnels and a see-saw on a cushioned outdoor floor." },
   ],
   image: "outdoor-play-area",
 };

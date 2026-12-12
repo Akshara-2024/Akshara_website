@@ -271,12 +271,12 @@ export const assets: AssetEntry[] = [
   },
   {
     original: "WhatsApp Image 2026-12-01 at 12.09.07 (1).jpeg",
-    slug: "teachers-stage-dance",
+    slug: "parents-stage-dance",
     width: 1600,
     height: 1067,
-    alt: "Teachers in matching floral sarees performing together on stage in front of a peacock-feather screen",
-    usedIn: ["team", "gallery"],
-    notes: "Only group photo of staff, used as the team section header until individual photos arrive.",
+    alt: "Parents in matching floral sarees performing a dance together on stage in front of a peacock-feather screen",
+    usedIn: ["gallery"],
+    notes: "Parents' dance performance (not staff).",
     objectPosition: "60% 35%",
     galleryCategory: "events",
   },
@@ -379,7 +379,7 @@ export const assets: AssetEntry[] = [
  *  - Awards and affiliations marquee: no partner or accreditation logo files
  *    (the banner shows small logos and "ISO 9001:2015 certified" but they're unreadable)
  *  - Upcoming events: every photo is from a past event
- *  - Meals and transport ("Why parents choose us"): icons only, no photos
+ *  - Meals ("Why parents choose us"): icons only, no photos
  */
 export const missingImages = [
   "team-portraits",

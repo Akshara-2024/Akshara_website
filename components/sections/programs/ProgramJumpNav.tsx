@@ -13,7 +13,7 @@ export function ProgramJumpNav() {
               href={`#${p.slug}`}
               className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-5 font-display font-bold text-ink shadow-soft ring-1 ring-ink/5 transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-star"
             >
-              <span aria-hidden className={cn("size-3 rounded-full ring-1 ring-ink/15", accent[p.accent].dot)} />
+              <span aria-hidden className={cn("size-3 rounded-full", accent[p.accent].dot)} />
               {p.name}
             </a>
           </li>

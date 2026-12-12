@@ -147,15 +147,15 @@ npx lighthouse http://localhost:3000 --view
 | `content/site.ts` → `map` | Exact Google Maps share link and embed URL. A search link based on the address is used for now. |
 | `content/site.ts` → `social` | Instagram / Facebook / YouTube URLs (hidden while empty) |
 | `content/home.ts` → `stats[3]` | Fourth stat, e.g. years running or number of families (must be real) |
-| `content/home.ts` → `dayTimeline` | Confirm the order of the daily routine and add times between 9:00 AM and 2:00 PM |
-| `content/programs.ts` | Age range for Playgroup, Mont I, Mont II, Daycare and After-School. After-school batch timings. Daycare meals / nap routine. Please also confirm the focus-area bullets. |
+| `content/home.ts` → `dayTimeline` | Confirm the order of the daily routine and add times between 9:30 AM and 2:00 PM |
+| `content/programs.ts` | After-school age range and batch timings. Daycare meals / nap routine. Please also confirm the focus-area bullets (Nursery's are new). |
 | `content/testimonials.ts` | Three real parent reviews (with permission) |
 | `content/events.ts` → `upcomingEvents` | Any upcoming events |
 | `content/affiliations.ts` | Logo files for ISO 9001:2015 or partner bodies, if you'd like the marquee |
-| Photos | Teacher portraits (team grid), founder photo, a daycare photo. A vector or high-resolution logo would also make it sharper on retina screens. |
+| Photos | A staff group photo (`content/about.ts` → `team.groupPhoto`), teacher portraits (team grid), founder photo, a daycare photo. A vector or high-resolution logo would also make it sharper on retina screens. |
 | `content/about.ts` → `story.paragraphs[2]` | How and when the school started, and the founder's vision |
 | `content/about.ts` → `founder` | Founder's name, role and a short message to parents (plus a photo slug, once available) |
 | `content/about.ts` → `team.members` | Teacher names, roles and photo slugs (the grid appears once filled) |
 | `content/programs.ts` → `daycareRoutine` | What happens in daycare between 2 PM and 7 PM |
 
-Facts already used, from the school's storefront banner and the owner: ISO 9001:2015 certified · 10:1 teacher ratio · CCTV monitoring · 24/7 power backup · transport facility · syllabus compatible with CBSE & IGCSE · affordable fees · Montessori Preschool (Playgroup to Mont II) · Daycare until 7 PM · 20 after-school activities · school hours 9 AM – 2 PM.
+Facts already used, from the school's storefront banner and the owner: ISO 9001:2015 certified · 10:1 teacher ratio · CCTV monitoring · 24/7 power backup · syllabus compatible with CBSE & IGCSE · affordable fees · Montessori Preschool (Playgroup to Mont II) · 20 after-school activities. Class ages and timings from the school (Dec 2026): Playgroup 2–2 yrs 11 months and Nursery 3–3 yrs 11 months, 9:30 AM – 12:30 PM; Mont I 4–4 yrs 11 months and Mont II 5–5 yrs 11 months, 9:30 AM – 2 PM; Daycare from 2 years, 9 AM – 7 PM. No transport facility.
