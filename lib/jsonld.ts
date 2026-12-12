@@ -33,7 +33,7 @@ export function schoolJsonLd() {
     areaServed: `${site.address.area}, ${site.address.city}`,
     ...(hours ? { openingHoursSpecification: hours } : {}),
     sameAs: Object.values(site.social).filter(Boolean),
-    knowsAbout: ["Montessori education", "Play school", "Daycare", "After-school activities"],
+    knowsAbout: ["Montessori education", "Play school", "Daycare", "After-school activities", "Tuition"],
     // full address string for convenience in other schema blocks
     disambiguatingDescription: fullAddress(),
   };

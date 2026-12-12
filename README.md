@@ -148,7 +148,7 @@ npx lighthouse http://localhost:3000 --view
 | `content/site.ts` → `social` | Instagram / Facebook / YouTube URLs (hidden while empty) |
 | `content/home.ts` → `stats[3]` | Fourth stat, e.g. years running or number of families (must be real) |
 | `content/home.ts` → `dayTimeline` | Confirm the order of the daily routine and add times between 9:30 AM and 2:00 PM |
-| `content/programs.ts` | After-school age range and batch timings. Daycare meals / nap routine. Please also confirm the focus-area bullets (Nursery's are new). |
+| `content/programs.ts` | Ages for the after-school activities (Yoga, Carnatic vocal, Abacus, Vedic Maths, Hindi) and batch timings. Daycare meals / nap routine. Please also confirm the focus-area bullets (Nursery's are new). |
 | `content/testimonials.ts` | Three real parent reviews (with permission) |
 | `content/events.ts` → `upcomingEvents` | Any upcoming events |
 | `content/affiliations.ts` | Logo files for ISO 9001:2015 or partner bodies, if you'd like the marquee |
@@ -158,4 +158,4 @@ npx lighthouse http://localhost:3000 --view
 | `content/about.ts` → `team.members` | Teacher names, roles and photo slugs (the grid appears once filled) |
 | `content/programs.ts` → `daycareRoutine` | What happens in daycare between 2 PM and 7 PM |
 
-Facts already used, from the school's storefront banner and the owner: ISO 9001:2015 certified · 10:1 teacher ratio · CCTV monitoring · 24/7 power backup · syllabus compatible with CBSE & IGCSE · affordable fees · Montessori Preschool (Playgroup to Mont II) · 20 after-school activities. Class ages and timings from the school (Dec 2026): Playgroup 2–2 yrs 11 months and Nursery 3–3 yrs 11 months, 9:30 AM – 12:30 PM; Mont I 4–4 yrs 11 months and Mont II 5–5 yrs 11 months, 9:30 AM – 2 PM; Daycare from 2 years, 9 AM – 7 PM. No transport facility.
+Facts already used, from the school's storefront banner and the owner: ISO 9001:2015 certified · 10:1 teacher ratio · CCTV monitoring · 24/7 power backup · syllabus compatible with CBSE & IGCSE · affordable fees · Montessori Preschool (Playgroup to Mont II) · after-school: Yoga, Carnatic vocal, Abacus, Vedic Maths, Hindi tuition, tuition for Classes 1 – 10 (CBSE & State Board), special Maths tuition for Classes 6 – 12. Class ages and timings from the school (Dec 2026): Playgroup 2–2 yrs 11 months and Nursery 3–3 yrs 11 months, 9:30 AM – 12:30 PM; Mont I 4–4 yrs 11 months and Mont II 5–5 yrs 11 months, 9:30 AM – 2 PM; Daycare from 2 years, 9 AM – 7 PM. No transport facility.

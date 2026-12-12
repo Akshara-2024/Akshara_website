@@ -7,9 +7,9 @@ import { programs, programsPage } from "@/content/programs";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Programs: Playgroup, Nursery, Mont I, Mont II, Daycare & After-School",
+  title: "Programs: Playgroup, Nursery, Mont I, Mont II, Daycare & Tuition",
   description:
-    "Montessori Playgroup and Nursery (9:30 AM – 12:30 PM), Mont I and Mont II (9:30 AM – 2 PM), daycare from age 2 (9 AM – 7 PM) and 20 after-school activities at Akshara Academy, Alapakkam, Chennai.",
+    "Montessori Playgroup and Nursery (9:30 AM – 12:30 PM), Mont I and Mont II (9:30 AM – 2 PM), daycare from age 2 (9 AM – 7 PM) and after-school activities and tuition for Classes 1 – 12 at Akshara Academy, Alapakkam, Chennai.",
   path: "/programs",
 });
 

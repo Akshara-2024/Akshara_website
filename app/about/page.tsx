@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "Akshara Academy is a Montessori play school and daycare in Alapakkam, Chennai, with a 10:1 teacher ratio, CCTV monitoring and 20 after-school activities.",
+    "Akshara Academy is a Montessori play school and daycare in Alapakkam, Chennai, with a 10:1 teacher ratio, CCTV monitoring, after-school activities and tuition.",
   path: "/about",
 });
 

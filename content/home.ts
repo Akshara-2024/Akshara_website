@@ -9,7 +9,7 @@ export const hero = {
   eyebrowShort: "Play school & daycare · Alapakkam",
   headline: "Where little stars rise to the top",
   highlight: "little stars",
-  subtext: `${site.motto}. Playgroup to Mont II, daycare until 7 PM and 20 after-school activities, all in one happy place.`,
+  subtext: `${site.motto}. Playgroup to Mont II, daycare until 7 PM, after-school activities and tuition, all in one happy place.`,
   image: "sports-day-march-flag",
   imageCaption: "Sports Day 2026",
   badges: [
@@ -25,7 +25,7 @@ export const pillars = {
     {
       icon: "sprout",
       title: "Holistic development",
-      text: "Montessori learning in the classroom, plus 20 activities from Abacus to Silambam for growing minds and bodies.",
+      text: "Montessori learning in the classroom, plus Yoga, Carnatic vocal, Abacus and Vedic Maths for growing minds and bodies.",
       href: "/programs",
       accent: "leaf",
     },
@@ -49,7 +49,7 @@ export const pillars = {
 /** Stats band. `value` animates from 0; leave value empty to show `display` text as-is. */
 export const stats = [
   { value: 10, suffix: ":1", label: "Teacher ratio" },
-  { value: 20, suffix: "", label: "After-school activities" },
+  { value: undefined, display: "1 – 12", suffix: "", label: "Tuition for classes" },
   { value: 7, suffix: " PM", label: "Daycare open until" },
   { value: undefined, display: "{{TODO}}", suffix: "", label: "{{TODO: Years of trust / happy families}}" },
 ] as { value?: number; display?: string; suffix: string; label: string }[];
@@ -85,7 +85,7 @@ export const whyUs = {
     { icon: "cctv", title: "CCTV monitoring", text: "Classrooms and play areas monitored." },
     { icon: "users", title: "10:1 teacher ratio", text: "Small groups, more attention." },
     { icon: "zap", title: "24/7 power backup", text: "Comfortable classrooms, always." },
-    { icon: "music", title: "20 after-school activities", text: "Abacus to Silambam, under one roof." },
+    { icon: "shapes", title: "Tuition up to Class 12", text: "Classes 1 – 10 CBSE & State Board, Maths up to 12." },
     { icon: "book", title: "CBSE & IGCSE compatible", text: "A syllabus ready for big school." },
     { icon: "badge", title: "ISO 9001:2015 certified", text: "Quality processes you can trust." },
     { icon: "clock", title: "Daycare 9 AM – 7 PM", text: "From age 2, made for working parents." },

@@ -12,7 +12,7 @@ export const story = {
   eyebrow: "Our story",
   title: "Learning, culture and care under one roof",
   paragraphs: [
-    "At Akshara Academy, little ones start their school journey in bright Montessori classrooms and a soft-turf play area, then stay on for daycare until 7 PM or join one of our 20 after-school activities.",
+    "At Akshara Academy, little ones start their school journey in bright Montessori classrooms and a soft-turf play area, then stay on for daycare until 7 PM or join our after-school activities and tuition.",
     "From Sports Day and Annual Day on stage to Onam, Janmashtami, Ganesh Chaturthi, Navaratri and Diwali, every celebration is a chance for children to grow in confidence and stay connected to their culture.",
     "{{TODO: How and when Akshara Academy started, and the founder's vision (2–3 sentences)}}",
   ],

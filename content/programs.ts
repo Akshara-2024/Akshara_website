@@ -15,7 +15,7 @@ export interface Program {
 
 /**
  * Programs: Montessori Preschool (Playgroup, Nursery, Mont I, Mont II),
- * Daycare and After-School Activities. Ages and timings confirmed by the school (Dec 2026).
+ * Daycare and After-School & Tuition. Ages and timings confirmed by the school (Dec 2026).
  */
 export const programs: Program[] = [
   {
@@ -74,32 +74,31 @@ export const programs: Program[] = [
   },
   {
     slug: "after-school",
-    name: "After-School Activities",
-    age: "{{TODO: age range}}",
+    name: "After-School & Tuition",
+    age: "School children · tuition for Classes 1 – 12",
     timings: "{{TODO: batch timings}}",
-    summary: "20 activities from Abacus and Chess to Silambam and Bhajan, all in one place.",
-    focus: ["Abacus, Vedic Maths, Chess", "Dance, Vocal, Instruments", "Yoga, Karate, Silambam"],
+    summary: "Yoga, Carnatic vocal, Abacus, Vedic Maths and Hindi, plus tuition for Classes 1 – 10 and special Maths tuition up to Class 12.",
+    focus: ["Tuition for Classes 1 – 10, CBSE & State Board", "Special Maths tuition for Classes 6 – 12", "Yoga, Carnatic vocal, Abacus, Vedic Maths, Hindi"],
     accent: "leaf",
     image: "bhajan-performance",
     icon: "music",
   },
 ];
 
-/** Full list from the school banner */
+/** Activities and tuition, as confirmed by the school (Dec 2026) */
 export const afterSchoolActivities = [
-  "Abacus", "Vedic Maths", "Phonics", "Spoken English", "Grammar", "Drawing",
-  "Hindi Tuition", "Prachar Sabha", "Tuition", "Chess", "Classical Dance", "Western Dance",
-  "Vocal", "Instruments", "Zumba", "Yoga", "Karate", "Silambam", "Sloka", "Bhajan",
+  "Yoga", "Carnatic Vocal", "Abacus", "Vedic Maths", "Hindi Tuition",
+  "Tuition: Classes 1 – 10 (CBSE & State Board)", "Special Maths Tuition: Classes 6 – 12",
 ];
 
 export const programsPage = {
   hero: {
     eyebrow: "Programs",
     title: "A program for every little step",
-    text: "Montessori Preschool from Playgroup to Mont II, Daycare from 9 AM to 7 PM, and After-School Activities, all at one address in Alapakkam.",
+    text: "Montessori Preschool from Playgroup to Mont II, Daycare from 9 AM to 7 PM, and after-school activities and tuition, all at one address in Alapakkam.",
   },
   routineTitle: "A typical day",
-  activitiesTitle: "Activities on offer",
+  activitiesTitle: "Activities & tuition",
 };
 
 /**
